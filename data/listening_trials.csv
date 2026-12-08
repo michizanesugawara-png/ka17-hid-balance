@@ -1,0 +1,15 @@
+trial,setting_decimal,payload_hex,right_vs_center,left_vs_center,nominal_additional_db,note
+large_attenuation,0,00 00,baseline,baseline,0.0,subjective; nominal dB not measured
+large_attenuation,6,00 06,same,smaller,-3.0,subjective; nominal dB not measured
+large_attenuation,24,00 18,same,smaller,-12.0,subjective; nominal dB not measured
+large_attenuation,48,00 30,same,smaller,-24.0,subjective; nominal dB not measured
+large_attenuation,96,00 60,same,inaudible,-48.0,subjective; nominal dB not measured
+large_attenuation,120,00 78,same,not tested,-60.0,subjective; nominal dB not measured
+single_channel_threshold,0,00 00,baseline,baseline,0.0,subjective; nominal dB not measured
+single_channel_threshold,48,00 30,same,smaller,-24.0,subjective; nominal dB not measured
+single_channel_threshold,56,00 38,not tested,smaller,-28.0,subjective; nominal dB not measured
+single_channel_threshold,64,00 40,not tested,smaller,-32.0,subjective; nominal dB not measured
+single_channel_threshold,72,00 48,not tested,uncertain,-36.0,subjective; nominal dB not measured
+single_channel_threshold,80,00 50,not tested,inaudible,-40.0,subjective; nominal dB not measured
+single_channel_threshold,88,00 58,not tested,inaudible,-44.0,subjective; nominal dB not measured
+single_channel_threshold,96,00 60,same,inaudible,-48.0,subjective; nominal dB not measured
