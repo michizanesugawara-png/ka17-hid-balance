@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.jsonl
+.venv/
+KA17_ENV/
+*.bin
+*.elf
+*.zip
+*.flac
+*.wav
+local-analysis/
